@@ -3,7 +3,7 @@
 %% CORRECTED EXTENDED KALMAN FILTER IMPLEMENTATION
 %% =========================================================================
 
-% MAIN EXECUTION BLOCK
+
 disp('===============================================================')
 disp('IMPROVED Omni-wheeled Robot Vibration Detection & Rejection Pipeline');
 disp('===============================================================')
