@@ -1,0 +1,13 @@
+=== IMPROVED FILTER PERFORMANCE ===
+Position RMSE: 0.1010 m
+Position Max Error: 0.2439 m
+Position Mean Error: 0.0903 m
+Orientation RMSE: 0.4362 rad (24.99 deg)
+Orientation Max Error: 0.9985 rad (57.21 deg)
+Orientation Mean Error: 0.3857 rad (22.10 deg)
+
+Vibration Detection Statistics:
+No vib: 0.8%
+Low vib: 6.0%
+Med vib: 24.0%
+High vib: 69.1%
